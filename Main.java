@@ -4,6 +4,8 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.sql.ResultSet;
 
+
+
 public class Main {
     
     public static void main(String[] args) {
@@ -19,8 +21,6 @@ public class Main {
                 System.out.println("資料庫連線成功！");
             }
           
-            
-            
             
             
             String sql = "SELECT product_id, product_name, product_size "+ 
