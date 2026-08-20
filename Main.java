@@ -20,6 +20,9 @@ public class Main {
             }
           
             
+            
+            
+            
             String sql = "SELECT product_id, product_name, product_size "+ 
                          "FROM product WHERE product_category_id = ? "+
                          "AND product_name LIKE ?";
